@@ -1,0 +1,6 @@
+{
+  "name": "صنف‌بان (SenfBan)",
+  "description": "سامانه هوشمند و پیشخوان الکترونیکی مدیریت، جستجو و تعامل بی‌واسطه با اصناف و کسب‌وکارهای سراسر کشور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
